@@ -3,7 +3,6 @@
 Design was developed with a modern look and feel, with a fixed navigation bar and css on hover animations.  The column layout was hand rolled with easy to use class names to provide a clean and responsive UI.  Each expected user is provided with different table and forms dependent upon said users role, determined by either logging in (GC Members and System Admins), visiting the generated link sent via email (PhD Advisors), or simply visiting the registers form (Graduate Students).  Once logged in, a user is provided with a dashboard link representing the information one edit and view. 
 
 ![](https://raw.githubusercontent.com/oceass/gtams/master/docs/ui_view.png)
-Justification of Interface Design
 
 # Database Design
 ### Models
