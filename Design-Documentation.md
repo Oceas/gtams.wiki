@@ -23,7 +23,7 @@ Justification of Interface Design
   * GPA - Calculated Integer (Based on Completed Grad Courses not stored)
   * Publications - has_many association
   * PhD Advisors - has_many association restraint max of 2 (current and previous)
-  * Reference Letter (one chosen)
+  * Reference Letter (one chosen - uploaded by Current Advisor)
     * Body - text
     * File - PDF
   * timestamps - on form submission
