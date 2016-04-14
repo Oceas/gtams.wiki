@@ -3,6 +3,47 @@
 Justification of Interface Design
 
 # Database Design
-Justification of Database Design
+### Models
+
+#### User Interfaces
+* GTA Applicants
+  * ID - Integer - used for generated link
+  * Name - String
+  * PID - Unique Integer
+  * Email - Unique String
+  * Phone Number - Integer Length of 10, parsed by client
+  * PhD of CS - Boolean
+  * Number of semesters as student - Integer
+  * Passed SPEAK Test - String with set values
+  * Number of semesters as employee - Integer
+  * Completed Grad Courses - has_many association
+  * GPA - Calculated Integer (Based on Completed Grad Courses not stored)
+  * Publications - has_many association
+  * PhD Advisors - has_many association restraint max of 2 (current and previous)
+  * Reference Letter (one chosen)
+    * Body - text
+    * File - PDF
+  * timestamps - on form submission
+
+* Graduate Committee Member
+  * Email
+  * Password - Encrypted String
+
+* System Admin
+  * Email - Unique String
+  * Password - Encrypted String
+
+* PhD Advisor
+  * Name - String
+  * Email - Unique String
+
+* Completed Grad Courses
+  * Name - String
+  * Grade - Integer Enumeration (A=>4, B=3, C=>2, D=>1, F=>0)
+
+* Publications
+  * Title
+  * Citation info - Text
+  * Applicant - belongs_to association
 
 ![](https://raw.githubusercontent.com/oceass/gtams/master/docs/gtams_diagram.png)
