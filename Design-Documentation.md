@@ -5,7 +5,7 @@ Justification of Interface Design
 # Database Design
 ### Models
 
-#### User Interfaces
+#### Users
 * GTA Applicants
   * ID - Integer - used for generated link
   * Name - String
@@ -37,13 +37,35 @@ Justification of Interface Design
   * Name - String
   * Email - Unique String
 
+#### User's Objects
+
 * Completed Grad Courses
   * Name - String
   * Grade - Integer Enumeration (A=>4, B=3, C=>2, D=>1, F=>0)
+  * Applicant - belongs_to association
 
 * Publications
   * Title
   * Citation info - Text
   * Applicant - belongs_to association
+
+* GC Score 
+  * Value - Integer
+  * Applicant - belongs_to association
+  * GC Member - belongs_to association
+
+* Applicant Advisors
+  * Current - Boolean
+  * Applicant - belongs_to association
+  * Advisor - belongs_to association
+  * Time Period Start - Date
+  * Time Period End - Date
+
+#### User - has one (belongs_to)
+
+* Semester Session
+  * Name - String
+  * Form Deadline - Datetime
+  * ~~Form Deadline - Datetime~~ Unused
 
 ![](https://raw.githubusercontent.com/oceass/gtams/master/docs/gtams_diagram.png)
